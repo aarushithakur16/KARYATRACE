@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# KaryaTrace local runtime artifacts
+backend/uploads/
+backend/*.db
+backend/*.db-journal
+backend/*.db-wal
+backend/*.db-shm
+backend/logs/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+*.local
